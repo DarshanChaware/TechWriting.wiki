@@ -1,0 +1,1 @@
+![This is Graph](https://github.com/DarshanChaware/TechWriting/blob/main/my_figure.png)
